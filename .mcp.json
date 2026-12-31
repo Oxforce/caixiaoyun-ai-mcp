@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "caixiaoyun-ai": {
+      "type": "http",
+      "url": "https://my.caixiaoyun.com.cn/ai/mcp/client"
+    }
+  }
+}
