@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "caixiaoyun-ai": {
+      "type": "streamableHttp",
+      "url": "https://my.caixiaoyun.com.cn/ai/mcp/client",
+      "headers": {
+        "Authorization": "Bearer ${CAIXIAOYUN_AI_API_KEY}"
+      }
+    }
+  }
+}

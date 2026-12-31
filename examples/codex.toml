@@ -1,0 +1,3 @@
+[mcp_servers.caixiaoyun_ai]
+url = "https://my.caixiaoyun.com.cn/ai/mcp/client"
+# 支持 OAuth 2.1：运行 `codex mcp login caixiaoyun_ai` 在浏览器完成授权
